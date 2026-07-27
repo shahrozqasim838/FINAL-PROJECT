@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <header>
+
+<nav id="s2">
+
+<div id="s1">
+
+<img src="./4.png">
+
+<div>
+
+<h2>RANGERS</h2>
+
+<span>INSTITUTE OF COLLEGE</span>
+
+</div>
+
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="courses.html" >Courses</a></li>
+
+<li><a href="services.html" >Services</a></li>
+
+<li><a href="staff.html">Staff</a></li>
+
+<li><a href="projects.html">Projects</a></li>
+
+<li><a href="blog.html">Blog</a></li>
+
+<li><a href="contact.html" class="active">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+<section class="contact-form">
+
+    <div class="form-heading">
+        <h2>Student Registration Form</h2>
+        <p>Please fill in all the required information.</p>
+    </div>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+        <label for="father">Father Name</label>
+        <input type="text" id="father" name="father" placeholder="Enter your father name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+        <label for="cnic">CNIC / B-Form Number</label>
+        <input type="text" id="cnic" name="cnic" placeholder="XXXXX-XXXXXXX-X" required>
+
+        <label for="course">Select Course</label>
+        <select id="course" name="course" required>
+            <option value="">-- Select Course --</option>
+            <option>Computer Basic</option>
+            <option>Web Development</option>
+            <option>Digital Marketing</option>
+            <option>Mobile Repairing</option>
+            <option>AIT</option>
+        </select>
+
+        <label for="photo">Upload Your Photo</label>
+        <input type="file" id="photo" name="photo" accept="image/*">
+
+        <label for="cnicpic">Upload CNIC / B-Form</label>
+        <input type="file" id="cnicpic" name="cnicpic" accept="image/*,.pdf">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" placeholder="Write your message here..."></textarea>
+
+        <button type="submit">Submit Form</button>
+
+    </form>
+
+</section>
+</body>
+</html>

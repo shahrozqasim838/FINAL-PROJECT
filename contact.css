@@ -1,0 +1,236 @@
+/*=========================
+    STUDENT FORM
+=========================*/
+
+.contact-form{
+    width:100%;
+    padding:80px 3%;
+    background:#f5f7fa;
+}
+
+.form-heading{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.form-heading h2{
+    font-size:40px;
+    color:#003366;
+    margin-bottom:10px;
+}
+
+.form-heading p{
+    font-size:18px;
+    color:#666;
+}
+
+.contact-form form{
+    width:60%;
+    margin:auto;
+    background:#ffffff;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+.contact-form label{
+    display:block;
+    margin-top:18px;
+    margin-bottom:8px;
+    font-size:17px;
+    font-weight:bold;
+    color:#003366;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea{
+    width:100%;
+    padding:14px;
+    border:2px solid #dcdcdc;
+    border-radius:8px;
+    font-size:16px;
+    outline:none;
+    transition:0.3s;
+    box-sizing:border-box;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus{
+    border-color:#003366;
+    box-shadow:0 0 8px rgba(0,51,102,0.2);
+}
+
+/* File Upload */
+
+.contact-form input[type="file"]{
+    padding:10px;
+    background:#f9f9f9;
+    border:2px dashed #003366;
+    cursor:pointer;
+}
+
+/* Textarea */
+
+.contact-form textarea{
+    resize:vertical;
+    min-height:150px;
+}
+
+/* Submit Button */
+
+.contact-form button{
+    width:100%;
+    margin-top:30px;
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    background:#003366;
+    color:#ffffff;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.contact-form button:hover{
+    background:#0056b3;
+    transform:translateY(-3px);
+}
+
+/*=========================
+      RESPONSIVE
+=========================*/
+
+@media(max-width:992px){
+
+    .contact-form form{
+        width:80%;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .contact-form{
+        padding:60px 20px;
+    }
+
+    .contact-form form{
+        width:100%;
+        padding:25px;
+    }
+
+    .form-heading h2{
+        font-size:32px;
+    }
+
+    .form-heading p{
+        font-size:16px;
+    }
+
+    .contact-form label{
+        font-size:16px;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea{
+        font-size:15px;
+    }
+
+    .contact-form button{
+        font-size:16px;
+    }
+
+}
+header{
+    width:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:999;
+    background:#002147;
+    box-shadow:0 4px 15px rgba(0,0,0,.15);
+}
+
+#s2{
+
+    width:90%;
+    height:90px;
+    margin:auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+#s1{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+}
+
+#s1 img{
+
+    width:65px;
+    height:65px;
+    border-radius:50%;
+
+}
+
+#s1 h2{
+
+    color:#fff;
+    font-size:25px;
+
+}
+
+#s1 span{
+
+    color:#FFD700;
+    font-size:13px;
+    letter-spacing:2px;
+
+}
+
+#s2 ul{
+
+    display:flex;
+    list-style:none;
+
+}
+
+#s2 ul li{
+
+    margin-left:30px;
+
+}
+
+#s2 ul li a{
+
+    color:#fff;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:500;
+    transition:.4s;
+
+}
+#s2 ul li a:hover{
+
+    color:#FFD700;
+
+}
+
+.active{
+
+    color:#FFD700 !important;
+
+}
+body{
+    overflow-x: hidden;
+}

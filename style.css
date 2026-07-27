@@ -1,0 +1,380 @@
+/* =============================
+
+Rangers Institute of College
+
+Style Sheet
+
+Part-1
+
+============================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8f9fa;
+}
+
+/* ================= NAVBAR ================= */
+
+header{
+
+    width:100%;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    z-index:1000;
+
+    background:#002147;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+
+}
+
+.navbar{
+
+    width:90%;
+
+    margin:auto;
+
+    height:90px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+/* Logo */
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.logo img{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    margin-right:15px;
+
+}
+
+.logo h2{
+
+    color:#fff;
+
+    font-size:24px;
+
+    font-weight:700;
+
+}
+
+/* Menu */
+
+.navbar ul{
+
+    display:flex;
+
+    list-style:none;
+
+}
+
+.navbar ul li{
+
+    margin-left:30px;
+
+}
+
+.navbar ul li a{
+
+    color:#fff;
+
+    text-decoration:none;
+
+    font-size:17px;
+
+    font-weight:500;
+
+    transition:.4s;
+
+}
+
+.navbar ul li a:hover{
+
+    color:#FFD700;
+
+}
+
+.active{
+
+    color:#FFD700 !important;
+
+}
+
+/* ================= HERO ================= */
+
+.hero{
+
+    width:100%;
+
+    height:100vh;
+
+    background:url("../images/hero.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.overlay{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,33,71,.70);
+
+}
+
+.hero-content{
+
+    position:relative;
+
+    color:white;
+
+    text-align:center;
+
+    width:70%;
+
+}
+
+.hero-content h4{
+
+    font-size:25px;
+
+    letter-spacing:5px;
+
+    color:#FFD700;
+
+    margin-bottom:20px;
+
+}
+
+.hero-content h1{
+
+    font-size:65px;
+
+    margin-bottom:25px;
+
+}
+
+.hero-content p{
+
+    font-size:20px;
+
+    line-height:35px;
+
+    margin-bottom:40px;
+
+}
+
+/* Buttons */
+
+.hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+}
+
+.btn1{
+
+    background:#FFD700;
+
+    color:#002147;
+
+    text-decoration:none;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    font-weight:600;
+
+    transition:.4s;
+
+}
+
+.btn1:hover{
+
+    background:white;
+
+    transform:translateY(-5px);
+
+}
+
+.btn2{
+
+    background:transparent;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:15px 35px;
+
+    border:2px solid white;
+
+    border-radius:40px;
+
+    transition:.4s;
+
+}
+
+.btn2:hover{
+
+    background:white;
+
+    color:#002147;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:992px){
+
+.navbar{
+
+flex-direction:column;
+
+height:auto;
+
+padding:20px 0;
+
+}
+
+.navbar ul{
+
+margin-top:20px;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+.navbar ul li{
+
+margin:10px 15px;
+
+}
+
+.hero-content h1{
+
+font-size:45px;
+
+}
+
+.hero-content p{
+
+font-size:18px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero-content{
+
+width:90%;
+
+}
+
+.hero-content h1{
+
+font-size:35px;
+
+}
+
+.hero-content h4{
+
+font-size:20px;
+
+}
+
+.hero-content p{
+
+font-size:16px;
+
+line-height:28px;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.btn1,.btn2{
+
+width:220px;
+
+text-align:center;
+
+}
+
+.logo h2{
+
+font-size:18px;
+
+}
+
+.logo img{
+
+width:50px;
+
+height:50px;
+
+}
+
+}
